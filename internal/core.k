@@ -1,0 +1,7 @@
+namespace core;
+
+import std;
+
+fn triangle_area(dx: f64, dy: f64) -> f64 {
+    return 0.5 * dx * dy;
+}
