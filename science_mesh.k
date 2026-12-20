@@ -1,7 +1,7 @@
 namespace science_mesh;
 
 import std;
-import .internal.core;
+import .internal.science_mesh_core;
 
 struct MeshSummary {
     ok:         bool = false,
@@ -27,7 +27,7 @@ fn make_mesh(nx: i64, ny: i64, lx: f64, ly: f64) -> MeshSummary {
     let e = nx * (ny + 1) + ny * (nx + 1) + nx * ny;
     let dx = lx / (nx * 1.0);
     let dy = ly / (ny * 1.0);
-    let area = (f * 1.0) * core::triangle_area(dx, dy);
+    let area = (f * 1.0) * science_mesh_core::triangle_area(dx, dy);
     return MeshSummary {
         ok:         true,
         rc:         0,

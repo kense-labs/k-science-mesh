@@ -1,4 +1,4 @@
-namespace core;
+namespace science_mesh_core;
 
 import std;
 
