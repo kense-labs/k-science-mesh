@@ -13,12 +13,12 @@ struct MeshSummary {
     total_area: f64  = 0.0,
 }
 
-fn mesh_diagnostic(rc: i64) -> const u8[:] {
+inline fn mesh_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid mesh subdivisions or domain size";
 }
 
-fn make_mesh(nx: i64, ny: i64, lx: f64, ly: f64) -> MeshSummary {
+inline fn make_mesh(nx: i64, ny: i64, lx: f64, ly: f64) -> MeshSummary {
     if nx < 1 || ny < 1 || nx > 64 || ny > 64 || lx <= 0.0 || ly <= 0.0 {
         return MeshSummary { ok: false, rc: 1, .. };
     }
